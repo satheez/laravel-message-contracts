@@ -2,7 +2,7 @@
     "name": "satheez/laravel-message-contracts",
     "description": "Define, validate, version, and serialize message contracts shared between Laravel services.",
     "keywords": ["laravel", "message", "contracts", "microservices", "payload", "validation"],
-    "homepage": "https://github.com/satheez/laravel-message-contracts",
+    "homepage": "https://satheez.dev/projects/laravel-message-contracts/",
     "license": "MIT",
     "type": "library",
     "authors": [

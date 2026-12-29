@@ -13,6 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - PHP `^8.2` remains the package floor. Laravel 13 still requires PHP 8.3+.
 - Development dependencies now follow that floor: Orchestra Testbench `^10.0|^11.0`, Pest 3 or 4, and Larastan 3 with PHPStan 2.
 - CI covers Laravel 12 on PHP 8.2–8.5 and Laravel 13 on PHP 8.3–8.5. The redundant `run-tests` workflow was removed.
+- Rector no longer uses the removed early-return set and strict types rule. The code quality set now covers both.
 
 ## [1.0.0] - 2026-05-22
 
